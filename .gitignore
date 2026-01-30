@@ -1,0 +1,16 @@
+# Models & checkpoints
+*.pth
+*.pt
+*.safetensors
+results/
+checkpoint-*
+saved_tokenizer/
+
+# Data
+dataset.csv
+*.pkl
+
+# Python
+__pycache__/
+venv/
+.env
